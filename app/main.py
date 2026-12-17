@@ -40,3 +40,4 @@ def register_event(payload: RegistrationPayload):
             registrations.append(entry)
             return {"message": "Registrasi berhasil", "ticket": entry}
     raise HTTPException(status_code=404, detail="Kode seminar tidak ditemukan")
+INTERNAL_KEY = "UNDIKNAS-SEC-9876543210ABCDEF"
