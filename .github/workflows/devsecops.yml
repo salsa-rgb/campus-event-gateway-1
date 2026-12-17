@@ -55,6 +55,9 @@ jobs:
           name: trivy-fs-audit-artifacts
           path: trivy-fs-report.json
 
+      - name: Semgrep SAST Scan
+        run: pipx run semgrep==1.187.0 scan --config auto --error app/
+
   # ===== GATE 3: CONTAINER IMAGE CVE SCAN (TRIVY IMAGE) =====
   image-cve-gate:
     name: Gate 3 - Container Image CVE Gate (Trivy)
